@@ -4,6 +4,74 @@ All notable changes to Æxyr will be documented in this file.
 
 ---
 
+## [1.6.0] — 2026-12-18
+### Added
+- Expanded compatibility with next-generation AI models, including models with advanced reasoning capabilities
+- Reasoning Effort setting for controlling the depth of reasoning applied by supported models
+- Prompt Mode setting with automatic model compatibility selection and manual configuration options
+- Model compatibility notices within Agent Configuration to help users identify known limitations before starting a conversation
+
+### Changed
+- Updated default AI model selections across conversational, utility and browser automation tasks
+- Improved compatibility with newer AI models available through supported inference providers
+- Refined agent instructions to better accommodate differences between model generations
+- Improved error reporting for unavailable models, unsupported configurations and provider restrictions
+
+### Fixed
+- Resolved compatibility issues that prevented certain newly released AI models from receiving requests correctly
+- Fixed repeated inference attempts following non-recoverable provider errors
+- Corrected instances where rejected requests appeared as empty agent responses
+- Improved handling of model identification and provider-specific naming conventions
+- Resolved platform build inconsistencies affecting supported processor architectures
+
+---
+
+## [1.5.0] — 2026-10-22
+### Added
+- Root domain certificate support, allowing services to be published directly through a primary domain without requiring a subdomain
+- Domain selection controls for choosing between root domains and subdomains during certificate configuration
+- Repository URL field in Project settings for associating projects with their source repositories
+- Expanded on-demand installation support for application development environments and supporting packages
+
+### Changed
+- Reduced the default installation footprint by moving additional development environments to on-demand installation
+- Streamlined the base distribution to retain essential platform capabilities while reducing unnecessary bundled components
+- Updated agent deployment guidance to account for project-specific software requirements
+
+### Fixed
+- Corrected display issues affecting the license and end-user agreement pages
+- Resolved software compatibility issues affecting platform builds and optional development environments
+
+### Security
+- Reduced the number of software components included by default, limiting unnecessary exposure to vulnerabilities in unused development environments
+
+---
+
+## [1.4.0] — 2026-09-09
+### Added
+- Neural Cortex visualizer shortcut on the welcome screen for quicker access to the knowledge graph
+- Additional operational log views for platform configuration, service management and tunnel activity
+- Protected certificate indicators to identify assignments essential to platform availability
+
+### Changed
+- Standardized timestamps across the platform to respect the configured Platform Time Zone
+- Refreshed the welcome screen to better reflect Aexyr's neural identity and knowledge management capabilities
+- Improved Server Rack service controls for more reliable startup, shutdown and restart operations
+- Expanded log filtering to improve identification of informational messages and warnings across platform services
+
+### Fixed
+- Resolved false service failure notifications when stopping or restarting applications
+- Corrected instances where intentionally stopped services could restart unexpectedly
+- Improved shutdown handling for applications with multiple associated processes
+- Fixed certificate assignment and removal errors that could occur during secure remote access
+- Resolved compatibility issues with application startup configurations
+
+### Security
+- Strengthened deployment safeguards to reduce the risk of application configurations interfering with essential platform services
+- Added protection against accidental removal of the platform's active certificate assignment
+
+---
+
 ## [1.3.5] — 2026-09-07
 ### Added
 - Neural Cortex knowledge graph: a persistent, interconnected vault of notes that grows with every task, with 3D force-directed visualization and automatic context injection
