@@ -171,6 +171,15 @@ Connect to different LLM providers out of the box — from cloud API services of
 
 ## Quick Start
 
+### Native Desktop App
+
+If you prefer not to work with Docker directly, **ÆXYR Desktop** installs the AEXYR platform inside a managed local virtual machine with a one-click installer for Windows, Linux, and macOS. No Docker installation required.
+
+**[Download ÆXYR Desktop →](https://github.com/axonstellar/aexyr-desktop/releases/latest)**
+
+The Desktop application is free and open source (MIT licensed). AEXYR itself remains subject to the standard 10-day trial and licensing terms described below.
+
+
 ### Prerequisites
 
 - **Docker** 20.10+ installed
